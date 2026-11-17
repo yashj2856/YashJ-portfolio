@@ -4,52 +4,53 @@ import SectionHeading from "./SectionHeading";
 
 const skillCategories = [
   {
-    category: "Programming",
+    category: "Languages",
     skills: [
-      { name: "Java", level: 85 },
-      { name: "Python", level: 80 },
-      { name: "JavaScript", level: 90 },
-      { name: "SQL", level: 75 },
+      { name: "Python", level: 90 },
+      { name: "SQL", level: 82 },
+      { name: "C++", level: 78 },
     ],
   },
   {
-    category: "Frontend",
+    category: "AI Frameworks & Tools",
     skills: [
-      { name: "React.js", level: 90 },
-      { name: "HTML/CSS", level: 95 },
-      { name: "Tailwind CSS", level: 90 },
-      { name: "Responsive Design", level: 85 },
+      { name: "SBERT", level: 88 },
+      { name: "GPT-4o", level: 85 },
+      { name: "OCR", level: 80 },
+      { name: "AI pipelines", level: 78 },
     ],
   },
   {
-    category: "Backend",
+    category: "Web",
     skills: [
-      { name: "Node.js", level: 80 },
-      { name: "Express.js", level: 80 },
-      { name: "JWT Auth", level: 75 },
+      { name: "Socket.io", level: 80 },
+      { name: "JWT Authentication", level: 82 },
+      { name: "Responsive UI", level: 90 },
+      { name: "Modern Web APIs", level: 88 },
     ],
   },
   {
     category: "Databases",
     skills: [
-      { name: "MongoDB", level: 80 },
-      { name: "MySQL", level: 75 },
+      { name: "MongoDB", level: 84 },
+      { name: "MySQL", level: 80 },
     ],
   },
   {
-    category: "Machine Learning",
+    category: "Cloud & DevOps",
     skills: [
-      { name: "Scikit-learn", level: 70 },
-      { name: "NumPy/Pandas", level: 75 },
-      { name: "Matplotlib/Seaborn", level: 70 },
+      { name: "Docker", level: 78 },
+      { name: "Git", level: 90 },
+      { name: "GitHub", level: 90 },
+      { name: "CI/CD", level: 76 },
     ],
   },
   {
-    category: "Tools & Design",
+    category: "Core CS",
     skills: [
-      { name: "Git/GitHub", level: 85 },
-      { name: "Docker", level: 60 },
-      { name: "Figma", level: 70 },
+      { name: "DSA", level: 88 },
+      { name: "OOP", level: 86 },
+      { name: "DBMS", level: 82 },
     ],
   },
 ];

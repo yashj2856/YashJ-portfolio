@@ -4,27 +4,33 @@ import SectionHeading from "./SectionHeading";
 
 const projects = [
   {
-    title: "KolabIT",
-    subtitle: "Campus Skill-Sharing Platform",
-    tech: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT", "Tailwind CSS"],
+    title: "AcadAssist",
+    subtitle: "AI Academic Assistant",
+    tech: ["Python", "FAISS", "SBERT", "RAG", "GPT-4o", "Vector Search"],
     features: [
-      "Skill-based search",
-      "Project collaboration",
-      "Resource sharing hub",
-      "Community bulletin board",
-      "Real-time notifications",
-      "Gamified badges and profile highlights",
+      "Designed an AI-powered Retrieval-Augmented Generation system to answer university-related queries on academic regulations, course curriculum, credit structures, and institutional policies using verified PDF documents.",
+      "Implemented document processing using PDFPlumber, text chunking, SBERT embeddings, and FAISS for efficient semantic retrieval from official university documents.",
+      "Integrated GPT-4o to generate source-cited responses while reducing hallucinations and improving answer reliability.",
     ],
   },
   {
-    title: "Credit Card Fraud Detection",
-    subtitle: "ML-Based Fraud Classifier",
-    tech: ["Python", "NumPy", "Pandas", "Scikit-learn"],
+    title: "AI Onboarding Agent",
+    subtitle: "Multi-Agent Workflow Automation Platform",
+    tech: ["Grok LLM API", "Google Workspace APIs", "OAuth2", "Docker", "Node.js"],
     features: [
-      "Logistic Regression and Random Forest models",
-      "SMOTE for class imbalance",
-      "Evaluation using precision, recall, F1-score and ROC-AUC",
-      "Data preprocessing and visualization",
+      "Built a multi-agent AI system that converts natural-language onboarding requests into automated workflows using four coordinated agents for parsing, document management, scheduling, and communication.",
+      "Integrated Groq LLM API for AI-powered functionality, along with a YAML-based rules engine to enable configurable onboarding workflows without code changes.",
+      "Integrated Google Workspace APIs including Gmail, Calendar, Drive, and Sheets using OAuth2 authentication and Dockerized deployment.",
+    ],
+  },
+  {
+    title: "DeepGrade AI",
+    subtitle: "Intelligent Answer Evaluation Platform",
+    tech: ["FastAPI", "OCR", "SBERT", "AI Evaluation", "REST APIs"],
+    features: [
+      "Engineered an AI-powered answer evaluation platform leveraging OCR and Mistral AI to automate semantic grading of handwritten and typed answer sheets.",
+      "Developed a responsive interface and integrated FastAPI REST endpoints for document upload, AI evaluation, and result visualization.",
+      "Implemented an OCR flow for text extraction and preprocessing, achieving good evaluation accuracy on sample answer sheets while generating automated feedback.",
     ],
   },
 ];

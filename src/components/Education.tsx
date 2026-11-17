@@ -4,23 +4,25 @@ import SectionHeading from "./SectionHeading";
 
 const educationData = [
   {
-    institution: "Sardar Patel Institute of Technology",
-    degree: "B.Tech Computer Science and Engineering",
+    institution: "Sardar Patel Institute of Technology, Mumbai, Maharashtra",
+    degree: "B.Tech in Computer Science and Engineering",
     period: "2023 – 2027",
   },
   {
     institution: "Pearl Academy",
-    degree: "Minor in UI/UX Design",
+    degree: "Minor in UI/UX",
     period: "2024 – 2027",
   },
   {
-    institution: "Vidya Vikas Vidyalay",
-    degree: "Class X: 90.60% · Class XII: 81%",
+    institution: "Vidya Vikas Vidyalay, Jala, Maharashtra",
+    degree: "Class X: 90.60% · Class XII: 81.33% · GPA: 7.64",
     period: "",
   },
 ];
 
-const achievements = ["MHT-CET: 99.06%", "JEE Mains: 95.2%"];
+const achievements = [
+  "DevHacks 2026 Finalist: Reached the finals of DevHacks 2026, a national-level hackathon organized by Atharva College of Engineering, Mumbai.",
+];
 
 const Education = () => (
   <section className="py-24 px-6">

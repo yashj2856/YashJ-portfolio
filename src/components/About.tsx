@@ -19,7 +19,7 @@ const About = () => {
             I am a Computer Science student at{" "}
             <span className="text-primary font-medium">Sardar Patel Institute of Technology</span>, Mumbai,
             pursuing a B.Tech in Computer Science and Engineering with a minor in UI/UX from Pearl Academy.
-            I enjoy building full-stack applications, exploring machine learning, and designing intuitive user experiences.
+            I enjoy building AI-powered tools and user-centric experiences that solve real-world problems.
           </p>
         </motion.div>
       </div>

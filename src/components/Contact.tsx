@@ -5,8 +5,8 @@ import SectionHeading from "./SectionHeading";
 const contactItems = [
   { icon: Phone, label: "7756887852", href: "tel:7756887852" },
   { icon: Mail, label: "yash.jagtap23@spit.ac.in", href: "mailto:yash.jagtap23@spit.ac.in" },
-  { icon: Linkedin, label: "LinkedIn", href: "https://linkedin.com/in/" },
-  { icon: Github, label: "GitHub", href: "https://github.com/" },
+  { icon: Linkedin, label: "LinkedIn", href: "https://www.linkedin.com/" },
+  { icon: Github, label: "GitHub", href: "https://github.com/yashj2856" },
 ];
 
 const Contact = () => (

@@ -15,10 +15,23 @@ const Hero = () => {
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[500px] h-[500px] rounded-full bg-primary/5 blur-[120px]" />
 
       <div className="relative z-10 text-center max-w-3xl mx-auto">
+        <motion.div
+          initial={{ opacity: 0, scale: 0.9 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.5 }}
+          className="mb-8 flex justify-center"
+        >
+          <img
+            src="/profile-photo.png"
+            alt="Yash Jagtap"
+            className="h-32 w-32 sm:h-40 sm:w-40 rounded-full object-cover border-4 border-primary/20 shadow-[0_0_30px_rgba(94,234,212,0.3)]"
+          />
+        </motion.div>
+
         <motion.p
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
+          transition={{ duration: 0.5, delay: 0.1 }}
           className="text-primary font-mono text-sm mb-4 tracking-widest uppercase"
         >
           Welcome to my portfolio
@@ -27,7 +40,7 @@ const Hero = () => {
         <motion.h1
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.1 }}
+          transition={{ duration: 0.5, delay: 0.2 }}
           className="text-4xl sm:text-5xl md:text-7xl font-black leading-tight mb-4"
         >
           Hi, I'm{" "}
@@ -40,7 +53,7 @@ const Hero = () => {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="text-lg md:text-xl text-muted-foreground mb-3 font-mono"
         >
-          Computer Science Student | Full Stack Developer
+          Computer Science Student | AI & Software Developer
         </motion.p>
 
         <motion.p
